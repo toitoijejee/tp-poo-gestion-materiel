@@ -5,7 +5,7 @@ namespace TpGestionMateriel.App
 		protected int luminositeLumens;
 		protected bool cableHDMIInclus;
 
-		public Videoprojecteur(string reference, string marque, string modele, string etat, int luminositeLumens, bool cableHDMIInclus)
+		public Videoprojecteur(string reference, string marque, string modele, EtatMateriel etat, int luminositeLumens, bool cableHDMIInclus)
 			: base(reference, marque, modele, etat)
 		{
 			this.luminositeLumens = luminositeLumens;
@@ -18,12 +18,9 @@ namespace TpGestionMateriel.App
 		public bool GetCableHDMIInclus() { return cableHDMIInclus; }
 		public void SetCableHDMIInclus(bool value) { cableHDMIInclus = value; }
 
-		public override int CalculerDureeMoyenneUtilisation()
+		public override int CalculerDureeMaximaleEmprunt()
 		{
-			if (cableHDMIInclus)
-				return 5;
-			else
-				return 3;
+			return 3;
 		}
 
 		public override void AfficherInformations()

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TpGestionMateriel.App")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7ae394020e1f8f303455fa3f5d8b582baeea54e9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1f6f38fcd789d282e5eda3307eb6bb04f211a795")]
 [assembly: System.Reflection.AssemblyProductAttribute("TpGestionMateriel.App")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TpGestionMateriel.App")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,15 @@
+C:\Users\aconnetable\Desktop\TpGestionMateriel\TpGestionMateriel.App\obj\Debug\net10.0\TpGestionMateriel.App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aconnetable\Desktop\TpGestionMateriel\TpGestionMateriel.App\obj\Debug\net10.0\TpGestionMateriel.App.AssemblyInfoInputs.cache
+C:\Users\aconnetable\Desktop\TpGestionMateriel\TpGestionMateriel.App\obj\Debug\net10.0\TpGestionMateriel.App.AssemblyInfo.cs
+C:\Users\aconnetable\Desktop\TpGestionMateriel\TpGestionMateriel.App\obj\Debug\net10.0\TpGestionMateriel.App.csproj.CoreCompileInputs.cache
+C:\Users\aconnetable\Desktop\TpGestionMateriel\TpGestionMateriel.App\obj\Debug\net10.0\TpGestionMateriel.App.sourcelink.json
+C:\Users\aconnetable\Desktop\TpGestionMateriel\TpGestionMateriel.App\bin\Debug\net10.0\TpGestionMateriel.App.exe
+C:\Users\aconnetable\Desktop\TpGestionMateriel\TpGestionMateriel.App\bin\Debug\net10.0\TpGestionMateriel.App.deps.json
+C:\Users\aconnetable\Desktop\TpGestionMateriel\TpGestionMateriel.App\bin\Debug\net10.0\TpGestionMateriel.App.runtimeconfig.json
+C:\Users\aconnetable\Desktop\TpGestionMateriel\TpGestionMateriel.App\bin\Debug\net10.0\TpGestionMateriel.App.dll
+C:\Users\aconnetable\Desktop\TpGestionMateriel\TpGestionMateriel.App\bin\Debug\net10.0\TpGestionMateriel.App.pdb
+C:\Users\aconnetable\Desktop\TpGestionMateriel\TpGestionMateriel.App\obj\Debug\net10.0\TpGestionMateriel.App.dll
+C:\Users\aconnetable\Desktop\TpGestionMateriel\TpGestionMateriel.App\obj\Debug\net10.0\refint\TpGestionMateriel.App.dll
+C:\Users\aconnetable\Desktop\TpGestionMateriel\TpGestionMateriel.App\obj\Debug\net10.0\TpGestionMateriel.App.pdb
+C:\Users\aconnetable\Desktop\TpGestionMateriel\TpGestionMateriel.App\obj\Debug\net10.0\TpGestionMateriel.App.genruntimeconfig.cache
+C:\Users\aconnetable\Desktop\TpGestionMateriel\TpGestionMateriel.App\obj\Debug\net10.0\ref\TpGestionMateriel.App.dll

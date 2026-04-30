@@ -1,14 +1,20 @@
 namespace TpGestionMateriel.App
 {
+    public enum EtatMateriel
+    {
+        Bon,
+        AVerifier,
+        HorsService
+    }
     public abstract class Materiel
     {
         protected string reference;
         protected string marque;
         protected string modele;
-        protected string etat;
+        protected EtatMateriel etat;
         protected bool disponible;
 
-        protected Materiel(string reference, string marque, string modele, string etat)
+        protected Materiel(string reference, string marque, string modele, EtatMateriel etat)
         {
             this.reference = reference;
             this.marque = marque;
@@ -26,13 +32,13 @@ namespace TpGestionMateriel.App
         public string GetModele() { return modele; }
         public void SetModele(string value) { modele = value; }
 
-        public string GetEtat() { return etat; }
-        public void SetEtat(string value) { etat = value; }
+        public EtatMateriel GetEtat() { return etat; }
+        public void SetEtat(EtatMateriel value) { etat = value; }
 
         public bool GetDisponible() { return disponible; }
         public void SetDisponible(bool value) { disponible = value; }
 
-        public abstract int CalculerDureeMoyenneUtilisation();
+        public abstract int CalculerDureeMaximaleEmprunt();
         public abstract void AfficherInformations();
     }
 }

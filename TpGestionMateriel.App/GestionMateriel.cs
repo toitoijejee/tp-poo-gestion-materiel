@@ -23,12 +23,20 @@ namespace TpGestionMateriel.App
 			materiels = new List<Materiel>();
 		}
 
-		public void AjouterMateriel(Materiel m)
+		public bool AjouterMateriel(Materiel m)
 		{
+			if (m == null)
+				return false;
+			foreach (Materiel mat in materiels)
+			{
+				if (mat.GetReference() == m.GetReference())
+					return false;
+			}
 			materiels.Add(m);
+			return true;
 		}
 
-		public Materiel RechercherMateriel(string reference)
+		public Materiel? RechercherMateriel(string reference)
 		{
 			foreach (Materiel m in materiels)
 			{
@@ -42,23 +50,35 @@ namespace TpGestionMateriel.App
 
 		public bool EmprunterMateriel(string reference, string nouvelEtat)
 		{
-			Materiel m = RechercherMateriel(reference);
-			if (m != null && m.GetDisponible())
+			Materiel? m = RechercherMateriel(reference);
+			if (m == null || !m.GetDisponible() || m.GetEtat() == EtatMateriel.HorsService)
 			{
-				m.SetDisponible(false);
-				m.SetEtat(nouvelEtat);
-				return true;
+				return false;
 			}
-			return false;
+
+			if (m is OrdinateurPortable op && !op.GetPossedeChargeur())
+			{
+				return false;
+			}
+			if (m is Videoprojecteur vp && !vp.GetCableHDMIInclus())
+			{
+				return false;
+			}
+
+			m.SetDisponible(false);
+			if (Enum.TryParse<EtatMateriel>(nouvelEtat, out var etatConv))
+				m.SetEtat(etatConv);
+			return true;
 		}
 
 		public bool RetournerMateriel(string reference, string nouvelEtat)
 		{
-			Materiel m = RechercherMateriel(reference);
+			Materiel? m = RechercherMateriel(reference);
 			if (m != null && !m.GetDisponible())
 			{
 				m.SetDisponible(true);
-				m.SetEtat(nouvelEtat);
+				if (Enum.TryParse<EtatMateriel>(nouvelEtat, out var etatConv))
+					m.SetEtat(etatConv);
 				return true;
 			}
 			return false;
@@ -68,7 +88,7 @@ namespace TpGestionMateriel.App
 		{
 			foreach (Materiel m in materiels)
 			{
-				if (m.GetDisponible())
+				if (m.GetDisponible() && m.GetEtat() != EtatMateriel.HorsService)
 				{
 					m.AfficherInformations();
 				}
@@ -88,7 +108,7 @@ namespace TpGestionMateriel.App
 			int somme = 0;
 			foreach (Materiel m in materiels)
 			{
-				somme += m.CalculerDureeMoyenneUtilisation();
+				somme += m.CalculerDureeMaximaleEmprunt();
 			}
 			return somme;
 		}

@@ -5,7 +5,7 @@ namespace TpGestionMateriel.App
 		protected double tailleEcran;
 		protected bool styletInclus;
 
-		public Tablette(string reference, string marque, string modele, string etat, double tailleEcran, bool styletInclus)
+		public Tablette(string reference, string marque, string modele, EtatMateriel etat, double tailleEcran, bool styletInclus)
 			: base(reference, marque, modele, etat)
 		{
 			this.tailleEcran = tailleEcran;
@@ -18,12 +18,9 @@ namespace TpGestionMateriel.App
 		public bool GetStyletInclus() { return styletInclus; }
 		public void SetStyletInclus(bool value) { styletInclus = value; }
 
-		public override int CalculerDureeMoyenneUtilisation()
+		public override int CalculerDureeMaximaleEmprunt()
 		{
-			if (styletInclus)
-				return 7;
-			else
-				return 5;
+			return 7;
 		}
 
 		public override void AfficherInformations()

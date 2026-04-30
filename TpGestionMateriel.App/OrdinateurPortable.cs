@@ -5,7 +5,7 @@ namespace TpGestionMateriel.App
 		protected int ramGo;
 		protected bool possedeChargeur;
 
-		public OrdinateurPortable(string reference, string marque, string modele, string etat, int ramGo, bool possedeChargeur)
+		public OrdinateurPortable(string reference, string marque, string modele, EtatMateriel etat, int ramGo, bool possedeChargeur)
 			: base(reference, marque, modele, etat)
 		{
 			this.ramGo = ramGo;
@@ -18,12 +18,9 @@ namespace TpGestionMateriel.App
 		public bool GetPossedeChargeur() { return possedeChargeur; }
 		public void SetPossedeChargeur(bool value) { possedeChargeur = value; }
 
-		public override int CalculerDureeMoyenneUtilisation()
+		public override int CalculerDureeMaximaleEmprunt()
 		{
-			if (ramGo >= 8)
-				return 10;
-			else
-				return 7;
+			return 14;
 		}
 
 		public override void AfficherInformations()
