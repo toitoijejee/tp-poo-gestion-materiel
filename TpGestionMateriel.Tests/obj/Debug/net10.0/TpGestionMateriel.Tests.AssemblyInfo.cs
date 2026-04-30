@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TpGestionMateriel.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1f6f38fcd789d282e5eda3307eb6bb04f211a795")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+374ee663307468656786fef43cc05bf68f45f03e")]
 [assembly: System.Reflection.AssemblyProductAttribute("TpGestionMateriel.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TpGestionMateriel.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
