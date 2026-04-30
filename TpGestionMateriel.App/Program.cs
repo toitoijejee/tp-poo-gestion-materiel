@@ -6,7 +6,6 @@ class Program
 {
     static void Main(string[] args)
     {
-        // Création des matériels demandés
         var pc1 = new OrdinateurPortable("PC-001", "Dell", "Latitude 5420", EtatMateriel.Bon, 16, true);
         var pc2 = new OrdinateurPortable("PC-002", "HP", "ProBook 450", EtatMateriel.Bon, 8, false);
         var tab1 = new Tablette("TAB-001", "Samsung", "Galaxy Tab A8", EtatMateriel.Bon, 10.5, true);
